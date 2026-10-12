@@ -52,5 +52,7 @@ The recovery count is retained because it shows the planner/controller respondin
 
 ## Reproduction evidence
 
+**Where does the error grow?** `scripts/plot_trajectory_error.py <trajectory_final.txt> <groundtruth.txt>` draws the route coloured by error, the error over the distance, and the error of short stretches. A slow rise is drift, a jump is a lost track. Its self-test (`--self-test`) passes on a route with a known jump. No chart is shown here yet: the recorded trajectories are on the machine that ran pySLAM.
+
 The exact commands, dates, observations, and verification status belong in [the runbook](../RUNBOOK.md). The evaluation script is `scripts/eval_trajectory.py`; its intended metric is documented in the repository README and runbook.
 
