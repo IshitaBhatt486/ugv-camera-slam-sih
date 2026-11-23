@@ -1,13 +1,13 @@
 # Andromeda
 
+![GPS fails, the rover maps its own way with visual SLAM](media/gps_denied_slam_cartoon.gif)
+
 **GPS-denied UGV navigation with visual SLAM.** Andromeda is a hardware-free proof of concept for search-and-rescue, agriculture, and delivery scenarios where GPS is unavailable or unreliable.
 
 It demonstrates two complementary tracks:
 
 - **Real-image perception:** monocular pySLAM reconstructs a sparse map and camera trajectory from phone footage.
 - **Simulated autonomy:** Gazebo, RTAB-Map, and Nav2 build an occupancy grid and navigate a TurtleBot3 to a goal without GPS.
-
-> The tracks are intentionally separate: the phone map has arbitrary monocular scale and is not fed into the Gazebo/Nav2 map.
 
 ## Results
 
@@ -41,13 +41,8 @@ Inside the container, run `./scripts/check_gpu.sh` before Gazebo; it must report
 ## Documentation
 
 - [Project documentation](docs/README.md)
-- [Internal engineering notes](internal-docs/README.md)
 - [Specification and decisions](SPEC.md)
 - [Detailed runbook](RUNBOOK.md)
-
-## Scope
-
-The simulation is GPS-denied but not purely camera-only: RTAB-Map uses RGB-D data and Gazebo wheel odometry. Simulated depth is noise-free, and real-hardware terrain/light robustness remains future work.
 
 # Team Members
 Team Andromeda
@@ -60,3 +55,5 @@ Team Andromeda
 
 # License
 MIT licensed; local pySLAM patches remain subject to pySLAM's GPLv3 terms.
+
+The formulas are explained in [the maths](docs/math.md).

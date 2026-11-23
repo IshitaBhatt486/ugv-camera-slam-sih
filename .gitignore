@@ -15,6 +15,11 @@ media/calib/*
 !media/phone_walk_clip_selection.png
 
 *.tar.gz
+# images shown in the README
+!media/gps_denied_slam_cartoon.gif
+!media/rover_icon.gif
+!media/rover_icon.webp
+!media/rover_icon.png
 docker/build.log
 __pycache__/
 *.npz
@@ -22,3 +27,18 @@ phone_calib.yaml
 vendor/
 
 internal-docs/
+
+# Local notes, art-builder scripts and scratch files
+context.md
+scripts/make_cartoon_gif.py
+scripts/make_icon_gif.py
+
+# Internal notes
+CONTEXT.md
+notes.md
+notes.txt
+CLAUDE.md
+AGENTS.md
+.claude/
+.agents/
+brag-output/
